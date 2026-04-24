@@ -1,0 +1,201 @@
+Workout_Type,Muscle_Group,Sleep_Hours,Water_Intake_L,Heart_Rate,DOMS_Level,Stress_Level,Steps,Recovery_Status
+Flexibility,Core,6.1,3.31,128,7,4,6204,Fully Recovered
+Strength,Upper Body,7.7,3.45,91,6,1,10241,Fully Recovered
+Flexibility,Core,4.3,3.65,148,7,3,2064,Slightly Fatigued
+Flexibility,Core,6.9,2.69,143,8,9,11741,Slightly Fatigued
+HIIT,Core,7.3,1.43,69,1,8,7346,Overtrained
+HIIT,Core,7.9,1.51,165,8,1,3895,Slightly Fatigued
+Strength,Full Body,7.4,1.94,169,4,4,7194,Overtrained
+Flexibility,Upper Body,8.8,2.23,134,8,6,7657,Fully Recovered
+HIIT,Upper Body,8.4,1.82,120,4,4,9383,Slightly Fatigued
+Cardio,Full Body,7.1,3.03,118,7,6,12621,Overtrained
+Strength,Lower Body,8.6,1.93,131,3,5,2206,Fully Recovered
+Flexibility,Core,7.6,1.95,109,10,6,9600,Overtrained
+HIIT,Upper Body,7.8,2.1,165,8,4,6784,Overtrained
+Flexibility,Upper Body,4.7,3.06,138,3,8,6995,Overtrained
+HIIT,Core,8.9,1.04,177,8,2,14495,Overtrained
+HIIT,Core,8.3,4.0,142,9,4,2716,Overtrained
+Strength,Upper Body,8.8,2.74,126,10,7,6733,Overtrained
+HIIT,Core,5.0,2.61,148,5,4,14952,Slightly Fatigued
+Flexibility,Full Body,8.0,1.16,136,7,3,6357,Overtrained
+Flexibility,Full Body,6.4,2.22,150,8,6,8840,Slightly Fatigued
+Strength,Upper Body,4.8,3.94,130,7,3,3362,Overtrained
+Strength,Full Body,6.2,1.44,108,9,3,9535,Overtrained
+Strength,Full Body,5.7,2.7,72,10,4,10324,Overtrained
+Flexibility,Full Body,9.0,3.03,115,5,5,10145,Slightly Fatigued
+Cardio,Core,4.9,1.29,177,6,2,3148,Overtrained
+HIIT,Core,8.8,2.54,84,5,3,10469,Overtrained
+Strength,Lower Body,4.7,2.77,94,1,10,2487,Fully Recovered
+HIIT,Core,5.5,1.1,115,7,9,2950,Fully Recovered
+Cardio,Lower Body,7.2,3.53,141,3,10,4854,Fully Recovered
+HIIT,Full Body,4.2,1.73,64,2,5,11347,Slightly Fatigued
+HIIT,Full Body,4.1,1.5,126,4,1,12684,Slightly Fatigued
+Cardio,Full Body,5.8,2.22,157,5,9,7695,Fully Recovered
+Flexibility,Upper Body,6.2,1.28,108,7,6,12970,Overtrained
+HIIT,Upper Body,4.1,1.73,143,2,10,2603,Fully Recovered
+HIIT,Upper Body,6.1,2.59,100,1,1,10039,Overtrained
+HIIT,Upper Body,7.2,1.76,93,4,10,11864,Slightly Fatigued
+Flexibility,Lower Body,4.3,3.06,180,2,9,12780,Fully Recovered
+Flexibility,Core,6.1,3.08,61,10,8,10439,Fully Recovered
+Cardio,Core,6.5,2.64,151,7,4,9164,Fully Recovered
+Cardio,Upper Body,5.1,1.68,121,5,4,2395,Slightly Fatigued
+Cardio,Lower Body,4.2,2.45,180,9,10,5491,Slightly Fatigued
+Strength,Core,6.3,1.51,68,6,1,10367,Fully Recovered
+Flexibility,Core,7.2,3.19,127,7,7,9676,Slightly Fatigued
+Cardio,Full Body,5.7,1.4,95,7,5,13026,Fully Recovered
+Flexibility,Upper Body,8.6,2.8,115,4,5,8964,Overtrained
+Flexibility,Core,7.6,1.51,74,7,7,14306,Fully Recovered
+Flexibility,Upper Body,6.6,3.45,93,1,6,2300,Overtrained
+Cardio,Full Body,6.0,3.31,78,3,5,8972,Fully Recovered
+HIIT,Full Body,5.1,1.03,170,10,6,12013,Fully Recovered
+HIIT,Lower Body,5.4,2.35,60,9,10,3121,Fully Recovered
+Cardio,Upper Body,4.5,3.78,89,9,9,13666,Overtrained
+Flexibility,Lower Body,8.2,3.34,106,2,5,10762,Fully Recovered
+Flexibility,Upper Body,9.0,1.67,169,2,7,11681,Overtrained
+Cardio,Upper Body,5.6,3.18,118,10,4,5010,Slightly Fatigued
+Flexibility,Full Body,7.9,2.19,129,2,4,13381,Fully Recovered
+Flexibility,Core,8.9,3.86,122,5,7,7456,Overtrained
+Strength,Lower Body,6.5,1.88,84,1,7,2375,Overtrained
+Flexibility,Core,5.7,2.44,144,7,10,5465,Overtrained
+Flexibility,Lower Body,6.8,2.17,165,4,4,8873,Fully Recovered
+Flexibility,Lower Body,8.4,1.94,170,4,4,4887,Fully Recovered
+Flexibility,Lower Body,8.8,1.84,75,10,8,10344,Slightly Fatigued
+Strength,Full Body,5.8,3.85,152,4,2,8008,Fully Recovered
+Flexibility,Lower Body,6.3,1.69,143,10,1,14264,Overtrained
+Flexibility,Core,6.2,1.1,103,1,3,9886,Fully Recovered
+HIIT,Upper Body,7.4,2.29,75,6,3,2583,Slightly Fatigued
+Strength,Lower Body,6.6,2.37,138,6,7,13376,Slightly Fatigued
+HIIT,Lower Body,4.7,1.24,148,4,3,7045,Fully Recovered
+HIIT,Upper Body,5.4,1.6,77,4,1,3017,Slightly Fatigued
+Flexibility,Core,8.3,1.5,90,2,10,5120,Slightly Fatigued
+Flexibility,Lower Body,7.7,2.52,73,5,3,6404,Fully Recovered
+Flexibility,Core,8.6,2.83,78,9,10,2432,Fully Recovered
+Cardio,Full Body,5.1,3.21,87,6,2,12558,Overtrained
+HIIT,Full Body,5.7,3.63,176,8,4,5852,Overtrained
+Strength,Upper Body,4.1,3.52,156,4,1,8791,Fully Recovered
+HIIT,Upper Body,4.6,2.99,134,9,7,9734,Overtrained
+HIIT,Lower Body,8.9,3.32,177,9,10,10880,Fully Recovered
+HIIT,Full Body,5.6,1.52,96,4,2,6349,Slightly Fatigued
+Cardio,Core,8.6,2.75,166,3,4,4816,Slightly Fatigued
+Flexibility,Upper Body,6.6,2.99,66,8,9,12880,Fully Recovered
+Cardio,Core,5.8,3.56,119,6,8,13435,Slightly Fatigued
+Strength,Core,6.2,2.33,141,1,2,9061,Slightly Fatigued
+Flexibility,Core,7.9,2.39,148,8,10,9121,Slightly Fatigued
+Strength,Upper Body,5.8,1.04,166,2,3,13649,Fully Recovered
+Flexibility,Lower Body,6.6,1.2,113,2,10,10538,Fully Recovered
+Cardio,Upper Body,8.0,2.89,110,1,4,13109,Fully Recovered
+HIIT,Lower Body,6.1,2.5,75,6,4,10030,Slightly Fatigued
+Cardio,Core,8.6,1.91,101,2,1,8034,Slightly Fatigued
+HIIT,Lower Body,7.1,2.95,138,2,8,2259,Overtrained
+Strength,Lower Body,5.8,3.84,77,3,8,6207,Overtrained
+HIIT,Lower Body,4.1,1.03,80,2,5,14750,Slightly Fatigued
+HIIT,Full Body,6.7,2.01,147,4,8,6466,Fully Recovered
+Cardio,Core,6.9,1.37,68,3,2,8108,Fully Recovered
+Flexibility,Lower Body,7.0,3.92,120,10,8,2285,Overtrained
+Cardio,Upper Body,7.8,3.63,176,6,7,12253,Overtrained
+Cardio,Lower Body,4.6,2.07,92,5,1,6157,Fully Recovered
+Strength,Upper Body,8.5,3.95,180,10,4,13933,Slightly Fatigued
+Strength,Full Body,7.1,3.55,106,2,10,11571,Fully Recovered
+Strength,Core,8.5,2.96,133,4,10,6022,Overtrained
+Flexibility,Core,6.9,2.34,104,3,3,3731,Fully Recovered
+Strength,Full Body,4.2,3.4,130,6,10,5935,Slightly Fatigued
+Flexibility,Full Body,6.6,2.9,102,10,4,7088,Fully Recovered
+Flexibility,Upper Body,6.4,1.42,87,1,10,8731,Overtrained
+Cardio,Full Body,5.5,3.13,151,3,9,9626,Fully Recovered
+Flexibility,Lower Body,4.4,1.53,146,9,1,9254,Fully Recovered
+Cardio,Core,6.4,3.43,113,7,10,2164,Slightly Fatigued
+Strength,Full Body,7.8,1.44,90,6,2,7769,Fully Recovered
+Flexibility,Upper Body,6.2,3.89,74,2,9,3529,Overtrained
+Flexibility,Core,7.2,2.24,61,2,7,2187,Overtrained
+HIIT,Lower Body,7.0,2.62,70,1,3,7954,Fully Recovered
+Flexibility,Core,5.0,3.72,142,6,4,2783,Fully Recovered
+Flexibility,Core,7.7,1.09,100,10,5,4668,Slightly Fatigued
+Cardio,Core,4.5,1.67,138,7,3,10985,Fully Recovered
+Flexibility,Core,4.5,2.48,155,4,9,10404,Overtrained
+Flexibility,Core,4.4,1.26,88,8,3,7502,Fully Recovered
+Flexibility,Upper Body,5.5,3.33,113,7,2,8947,Overtrained
+Flexibility,Full Body,5.7,1.45,153,5,5,5547,Fully Recovered
+Strength,Upper Body,6.6,2.38,114,3,7,14228,Overtrained
+Flexibility,Lower Body,8.6,3.85,117,9,3,9585,Fully Recovered
+Flexibility,Upper Body,7.0,2.62,125,2,8,10647,Overtrained
+Cardio,Full Body,5.2,3.27,114,10,5,4290,Slightly Fatigued
+Cardio,Core,7.1,1.88,141,8,8,5243,Fully Recovered
+Flexibility,Lower Body,5.9,2.26,140,8,7,4336,Overtrained
+Flexibility,Upper Body,7.5,2.9,119,6,10,10546,Overtrained
+Strength,Full Body,6.2,2.56,134,1,3,2223,Overtrained
+HIIT,Lower Body,5.5,2.28,160,3,2,10617,Fully Recovered
+Strength,Lower Body,6.3,2.05,129,4,2,13772,Slightly Fatigued
+Strength,Lower Body,4.3,2.07,110,6,1,5755,Fully Recovered
+Flexibility,Upper Body,4.9,3.45,60,4,5,11483,Fully Recovered
+Cardio,Full Body,4.0,2.29,153,4,10,10400,Fully Recovered
+HIIT,Full Body,8.0,1.51,169,3,6,6267,Slightly Fatigued
+HIIT,Core,8.8,3.68,161,10,9,14360,Slightly Fatigued
+Cardio,Full Body,4.9,2.43,62,6,8,7862,Overtrained
+Cardio,Upper Body,4.3,3.57,115,6,6,9423,Slightly Fatigued
+HIIT,Upper Body,4.3,2.04,172,1,8,12565,Fully Recovered
+Flexibility,Core,4.6,3.02,101,10,4,14541,Slightly Fatigued
+Strength,Full Body,4.5,1.57,133,2,9,4191,Overtrained
+Cardio,Core,5.1,3.61,140,9,6,13001,Overtrained
+HIIT,Full Body,8.6,2.38,110,1,6,4349,Overtrained
+HIIT,Lower Body,4.9,2.24,71,10,3,8316,Fully Recovered
+Strength,Upper Body,8.1,3.39,72,10,7,4535,Overtrained
+Strength,Full Body,6.2,2.33,159,4,1,14499,Overtrained
+HIIT,Core,8.2,2.14,149,1,4,11130,Fully Recovered
+Cardio,Core,6.5,2.72,94,9,9,6691,Slightly Fatigued
+Cardio,Full Body,4.6,2.74,85,2,6,7699,Slightly Fatigued
+Strength,Lower Body,6.0,2.1,109,4,2,9423,Overtrained
+Cardio,Full Body,7.4,2.95,111,2,4,13566,Fully Recovered
+HIIT,Core,7.2,1.52,100,8,6,3147,Slightly Fatigued
+Flexibility,Full Body,4.9,1.68,92,10,6,6177,Fully Recovered
+Cardio,Upper Body,7.8,3.16,153,2,5,7581,Slightly Fatigued
+Flexibility,Full Body,4.1,1.72,89,9,2,12782,Slightly Fatigued
+Cardio,Lower Body,5.5,2.59,71,4,7,9694,Overtrained
+Strength,Full Body,4.4,1.75,171,6,5,2318,Slightly Fatigued
+Flexibility,Upper Body,7.4,3.17,64,6,6,2534,Slightly Fatigued
+Cardio,Full Body,8.4,2.4,119,4,1,6562,Overtrained
+HIIT,Full Body,6.1,1.15,176,5,10,2019,Overtrained
+HIIT,Full Body,8.4,1.29,154,9,2,5419,Fully Recovered
+Cardio,Full Body,8.3,3.54,103,1,8,14112,Slightly Fatigued
+Strength,Lower Body,5.4,1.35,142,5,6,11507,Overtrained
+Strength,Upper Body,6.6,3.52,81,2,5,14146,Overtrained
+Strength,Full Body,4.3,3.31,158,6,9,5300,Fully Recovered
+Flexibility,Full Body,8.4,2.62,110,2,1,9523,Overtrained
+HIIT,Core,4.5,1.42,136,5,8,6871,Overtrained
+HIIT,Lower Body,7.1,1.23,140,4,2,13530,Overtrained
+Flexibility,Lower Body,7.9,2.38,161,3,6,13249,Fully Recovered
+Flexibility,Lower Body,5.1,2.76,102,5,10,10205,Overtrained
+Strength,Lower Body,7.9,3.74,167,3,5,12900,Overtrained
+Cardio,Core,8.9,3.35,74,3,8,9703,Overtrained
+Cardio,Lower Body,8.6,2.9,88,6,9,5328,Fully Recovered
+Cardio,Lower Body,5.9,2.83,157,10,4,3456,Fully Recovered
+Strength,Upper Body,6.0,1.17,167,2,6,5455,Slightly Fatigued
+HIIT,Core,5.6,3.13,69,2,3,2034,Overtrained
+HIIT,Full Body,6.6,2.07,87,7,7,10306,Fully Recovered
+Cardio,Full Body,4.5,2.3,87,4,4,3142,Fully Recovered
+HIIT,Lower Body,7.7,1.8,99,3,6,12681,Fully Recovered
+Flexibility,Full Body,7.3,1.05,149,6,3,5980,Slightly Fatigued
+Flexibility,Core,4.6,1.62,124,4,3,9885,Overtrained
+Flexibility,Lower Body,6.5,1.26,96,3,2,11009,Slightly Fatigued
+Strength,Full Body,7.6,1.48,111,9,10,4109,Slightly Fatigued
+Flexibility,Core,6.9,2.79,144,5,6,4938,Slightly Fatigued
+Flexibility,Core,6.7,3.32,83,7,10,7386,Slightly Fatigued
+Flexibility,Full Body,8.4,2.23,164,2,3,10994,Fully Recovered
+Flexibility,Lower Body,5.6,3.84,135,1,4,11606,Fully Recovered
+Flexibility,Upper Body,8.5,1.32,66,4,1,6091,Slightly Fatigued
+Cardio,Full Body,7.4,3.29,80,8,9,14827,Overtrained
+Flexibility,Lower Body,6.0,2.33,147,7,4,14915,Fully Recovered
+Cardio,Full Body,8.3,3.11,67,2,6,11446,Fully Recovered
+HIIT,Lower Body,5.7,2.46,135,8,10,12127,Fully Recovered
+Cardio,Core,4.8,1.77,88,4,7,12061,Slightly Fatigued
+Cardio,Upper Body,6.6,3.59,94,10,3,2251,Overtrained
+HIIT,Full Body,6.2,1.55,74,5,10,5274,Slightly Fatigued
+Cardio,Upper Body,5.2,2.82,62,3,9,10578,Slightly Fatigued
+Flexibility,Core,5.9,1.58,123,9,8,6412,Slightly Fatigued
+Strength,Full Body,5.0,2.28,110,6,6,9031,Fully Recovered
+HIIT,Upper Body,5.3,1.09,78,4,1,4896,Slightly Fatigued
+Cardio,Upper Body,7.4,3.44,88,5,2,12105,Overtrained
+Cardio,Upper Body,7.3,2.67,160,3,6,5205,Slightly Fatigued
+Strength,Lower Body,5.9,3.69,84,9,10,5846,Fully Recovered
+Flexibility,Upper Body,7.3,2.58,63,1,10,5978,Fully Recovered
+Cardio,Full Body,4.7,1.7,95,7,3,5839,Slightly Fatigued
+Flexibility,Lower Body,4.4,1.7,72,8,1,10656,Overtrained
